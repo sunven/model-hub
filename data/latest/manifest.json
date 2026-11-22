@@ -1,6 +1,6 @@
 {
-  "snapshotId": "20261121-18ba2087",
-  "generatedAt": "2026-11-21T11:32:24.460Z",
+  "snapshotId": "20261122-f03b1317",
+  "generatedAt": "2026-11-22T11:46:14.401Z",
   "sources": {
     "modelsDev": {
       "license": "MIT",
@@ -8,15 +8,15 @@
       "files": {
         "api": {
           "url": "https://models.dev/api.json",
-          "hash": "9afe118c19c8b85d6ae7a0f4c47be95fd3882c1304f6cc53ab60cd58a532732e",
-          "bytes": 6789801,
-          "fetchedAt": "2026-11-21T11:32:24.460Z"
+          "hash": "37960b584f3076053ae8f7315277e99ac23733234a6974c235cad1bff53beeff",
+          "bytes": 6792229,
+          "fetchedAt": "2026-11-22T11:46:14.401Z"
         },
         "models": {
           "url": "https://models.dev/models.json",
-          "hash": "f0653a3b159fdd552f4d8820bba2d3be1ee226f22e4d8831cdb3e9161bf91e8a",
-          "bytes": 533654,
-          "fetchedAt": "2026-11-21T11:32:24.460Z"
+          "hash": "b9d72a97a329c92c66df7c411b354d16b556140f49fe755166032e5fd10d3059",
+          "bytes": 540889,
+          "fetchedAt": "2026-11-22T11:46:14.401Z"
         }
       }
     },
@@ -32,13 +32,13 @@
           "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text/latest-00000-of-00001.parquet",
           "hash": "239038f6719d356628af34320a07b46c8e24d410ccfa0fbb26b39e7e9a4b000f",
           "bytes": 635072,
-          "fetchedAt": "2026-11-21T11:32:24.460Z"
+          "fetchedAt": "2026-11-22T11:46:14.401Z"
         },
         "webdev": {
           "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet",
           "hash": "221076337898bc4521a4d84a07d860f3040d2cabc2c20e9cb4a72109dcc84201",
           "bytes": 32882,
-          "fetchedAt": "2026-11-21T11:32:24.460Z"
+          "fetchedAt": "2026-11-22T11:46:14.401Z"
         }
       }
     }
@@ -48,7 +48,7 @@
     "as_of": "2026-11-20",
     "source": "ECB reference rate via Frankfurter",
     "source_url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY",
-    "fetched_at": "2026-11-21T11:32:24.460Z"
+    "fetched_at": "2026-11-22T11:46:14.401Z"
   },
   "counts": {
     "models": 43,
@@ -57,11 +57,11 @@
     "unmatched": 523
   },
   "files": {
-    "models.json": "d21d0a1803e87afaf23d95a5a4f9e2eb3392c21f14c43b49cde9e74c1bdcb8c7",
-    "offers.json": "1ce76f17f3724636a536d6f3406dff1ca845760a8985c0d8e69517552f2bd1cf",
+    "models.json": "55fd0664445b58aa7c51cf43f28d4cc441f7e13d58d4663b1792a2e4e505d2df",
+    "offers.json": "0759de4566c5d68ff38c446a886be1510bebf28aa68375c0f444931c642028fd",
     "scores.json": "ec82306d24cbee26c81d0444cc1d89746d6fc198673e84c53e759f7c801127dc",
     "unmatched.json": "37b0f0ec0afc720a573b917ab8190a40400bceac3d899ec7dc6dbb0c0981af64",
-    "validation-report.json": "bf81edcc9e7e6bdb30e2d24451bd6eb7b9bacdd4ccd6e0bc01b6fd236d56c1c3"
+    "validation-report.json": "2ad1a20c87faee687384e3b0096072bf1bbe320217799c87b64551135f825abc"
   },
   "overrides": {
     "count": 0,
@@ -79,20 +79,20 @@
   },
   "freshness": {
     "modelsDev": {
-      "fetchedAt": "2026-11-21T11:32:24.460Z",
+      "fetchedAt": "2026-11-22T11:46:14.401Z",
       "ageHours": 0,
       "thresholdHours": 48,
       "stale": false
     },
     "arena": {
-      "fetchedAt": "2026-11-21T11:32:24.460Z",
+      "fetchedAt": "2026-11-22T11:46:14.401Z",
       "ageHours": 0,
       "thresholdHours": 72,
       "stale": false
     },
     "fx": {
       "asOf": "2026-11-20",
-      "ageDays": 1,
+      "ageDays": 2,
       "thresholdDays": 14,
       "stale": false
     }
@@ -103,8 +103,8 @@
   },
   "notes": [
     "Local pipeline run. Site deployment is out of scope for this step.",
-    "models.dev snapshot fetchedAt=2026-11-21T11:32:24.460Z",
-    "Arena text/webdev fetchedAt=2026-11-21T11:32:24.460Z/2026-11-21T11:32:24.460Z",
+    "models.dev snapshot fetchedAt=2026-11-22T11:46:14.401Z",
+    "Arena text/webdev fetchedAt=2026-11-22T11:46:14.401Z/2026-11-22T11:46:14.401Z",
     "Arena text filtered to category=overall; webdev filtered to category=webdev; latest publish date, highest vote_count per model/org.",
     "No AA data embedded; AA links are external-only.",
     "FX 6.6777 2026-11-20 from ECB reference rate via Frankfurter.",
