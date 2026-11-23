@@ -17,9 +17,9 @@
   "stats": {
     "launchModels": 43,
     "models": 43,
-    "offers": 1734,
+    "offers": 1777,
     "scores": 61,
-    "unmatched": 523,
+    "unmatched": 525,
     "modelsWithScores": 33,
     "modelsWithoutScores": 10,
     "byBoard": {
@@ -27,29 +27,29 @@
       "webdev": 31
     },
     "offerStatusCounts": {
-      "available_unmarked": 1700,
+      "available_unmarked": 1743,
       "beta": 20,
       "deprecated": 14
     },
     "offerKindCounts": {
-      "cloud": 120,
+      "cloud": 122,
       "first_party": 59,
-      "gateway": 1555
+      "gateway": 1596
     },
     "availabilityCounts": {
       "available": 37,
       "mixed": 6
     },
-    "fxAgeDays": 2,
+    "fxAgeDays": 3,
     "arena": {
-      "textRows": 11291,
-      "webdevRows": 696,
-      "textCategoryRows": 426,
-      "webdevCategoryRows": 161,
-      "textDeduped": 426,
-      "webdevDeduped": 160,
+      "textRows": 11320,
+      "webdevRows": 700,
+      "textCategoryRows": 427,
+      "webdevCategoryRows": 162,
+      "textDeduped": 427,
+      "webdevDeduped": 161,
       "scores": 61,
-      "unmatched": 523,
+      "unmatched": 525,
       "matchedRows": 61,
       "byBoard": {
         "text": 30,
@@ -62,6 +62,6 @@
       "hash": "c66340a9362f142d6b60fc5bf60607c7c5e61c5dfe5b82bcb0e3246b723fdd85"
     }
   },
-  "generatedAt": "2026-11-22T11:46:14.401Z",
-  "snapshotId": "20261122-f03b1317"
+  "generatedAt": "2026-11-23T13:26:05.998Z",
+  "snapshotId": "20261123-f5f02d43"
 }
