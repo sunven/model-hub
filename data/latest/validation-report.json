@@ -18,7 +18,7 @@
   "stats": {
     "launchModels": 43,
     "models": 43,
-    "offers": 1839,
+    "offers": 1830,
     "scores": 61,
     "unmatched": 525,
     "modelsWithScores": 33,
@@ -28,18 +28,18 @@
       "webdev": 31
     },
     "offerStatusCounts": {
-      "available_unmarked": 1800,
-      "beta": 20,
-      "deprecated": 19
+      "available_unmarked": 1790,
+      "beta": 19,
+      "deprecated": 21
     },
     "offerKindCounts": {
-      "cloud": 134,
+      "cloud": 136,
       "first_party": 60,
-      "gateway": 1645
+      "gateway": 1634
     },
     "availabilityCounts": {
-      "available": 35,
-      "mixed": 8
+      "available": 34,
+      "mixed": 9
     },
     "fxAgeDays": 1,
     "arena": {
@@ -63,6 +63,6 @@
       "hash": "c66340a9362f142d6b60fc5bf60607c7c5e61c5dfe5b82bcb0e3246b723fdd85"
     }
   },
-  "generatedAt": "2026-11-25T13:18:37.024Z",
-  "snapshotId": "20261125-52b2d57d"
+  "generatedAt": "2026-11-26T12:58:10.771Z",
+  "snapshotId": "20261126-453b3412"
 }

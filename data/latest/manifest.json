@@ -1,6 +1,6 @@
 {
-  "snapshotId": "20261125-52b2d57d",
-  "generatedAt": "2026-11-25T13:18:37.024Z",
+  "snapshotId": "20261126-453b3412",
+  "generatedAt": "2026-11-26T12:58:10.771Z",
   "sources": {
     "modelsDev": {
       "license": "MIT",
@@ -8,15 +8,15 @@
       "files": {
         "api": {
           "url": "https://models.dev/api.json",
-          "hash": "007c871c30672ca678643a64f126f972be66100df5b0b69ce1d526af1c1bde63",
-          "bytes": 6934266,
-          "fetchedAt": "2026-11-25T13:18:37.024Z"
+          "hash": "92056f8058d04005d60c3c824d517819d0cf7a3ef25108a2bc9fef9c33d67005",
+          "bytes": 6833740,
+          "fetchedAt": "2026-11-26T12:58:10.771Z"
         },
         "models": {
           "url": "https://models.dev/models.json",
-          "hash": "baef2c84dd9150b74ee938b8e7169f7d5c8335ab86b3fb73b97ffa35647297d7",
-          "bytes": 544745,
-          "fetchedAt": "2026-11-25T13:18:37.024Z"
+          "hash": "e6abdc013bb960e7a02e0cdd75c1dbc6c18997dbb3e5f637f55d29060ff2a409",
+          "bytes": 549121,
+          "fetchedAt": "2026-11-26T12:58:10.771Z"
         }
       }
     },
@@ -32,36 +32,36 @@
           "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text/latest-00000-of-00001.parquet",
           "hash": "2d9e2e5c4b9a3a1530d980d6a7cd867fe2409a984eacada50976d5d4b1b59dc6",
           "bytes": 637943,
-          "fetchedAt": "2026-11-25T13:18:37.024Z"
+          "fetchedAt": "2026-11-26T12:58:10.771Z"
         },
         "webdev": {
           "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet",
           "hash": "972469c44db1a692973bfad61a85e01b04e1b65237fe4fe176a536bfa1ed4bb1",
           "bytes": 33089,
-          "fetchedAt": "2026-11-25T13:18:37.024Z"
+          "fetchedAt": "2026-11-26T12:58:10.771Z"
         }
       }
     }
   },
   "fx": {
-    "usd_to_cny": 6.6645,
-    "as_of": "2026-11-24",
+    "usd_to_cny": 6.6757,
+    "as_of": "2026-11-25",
     "source": "ECB reference rate via Frankfurter",
     "source_url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY",
-    "fetched_at": "2026-11-25T13:18:37.024Z"
+    "fetched_at": "2026-11-26T12:58:10.771Z"
   },
   "counts": {
     "models": 43,
-    "offers": 1839,
+    "offers": 1830,
     "scores": 61,
     "unmatched": 525
   },
   "files": {
-    "models.json": "55919ccbbe2aa8f9c5738f3a85ad8bde967027d6babb2c19bbec2299fdb6c36c",
-    "offers.json": "162cf581774046a8278d39cd0663e891437bc29c852b7d067f56b96aebf7a224",
+    "models.json": "27429faf23cddfd240ed52b5934cb26399674040a94ad136be0c3b3177a4642a",
+    "offers.json": "1a0e15b7168c717330f6afe2173ec19d632651315e9ebeefa343c3f2ea6e82a0",
     "scores.json": "a2aafde7d4aff7818dc40bec855847b916ed996df73c27146cd25e56ec00772c",
     "unmatched.json": "f9e11e5ae4e1942e094d1c9c6a6a019cde5ae2bac36dd80a06dc93ad067b03c8",
-    "validation-report.json": "8c958d3246f6068aec2cc089f872baab35d6725b770a01b669aa5f677ce2440b"
+    "validation-report.json": "698ea17ca9df7c719f0b47ad6fd4654dfb5b4ca85e9b3e7cbc74c592b0de5bb6"
   },
   "overrides": {
     "count": 0,
@@ -79,19 +79,19 @@
   },
   "freshness": {
     "modelsDev": {
-      "fetchedAt": "2026-11-25T13:18:37.024Z",
+      "fetchedAt": "2026-11-26T12:58:10.771Z",
       "ageHours": 0,
       "thresholdHours": 48,
       "stale": false
     },
     "arena": {
-      "fetchedAt": "2026-11-25T13:18:37.024Z",
+      "fetchedAt": "2026-11-26T12:58:10.771Z",
       "ageHours": 0,
       "thresholdHours": 72,
       "stale": false
     },
     "fx": {
-      "asOf": "2026-11-24",
+      "asOf": "2026-11-25",
       "ageDays": 1,
       "thresholdDays": 14,
       "stale": false
@@ -103,11 +103,11 @@
   },
   "notes": [
     "Local pipeline run. Site deployment is out of scope for this step.",
-    "models.dev snapshot fetchedAt=2026-11-25T13:18:37.024Z",
-    "Arena text/webdev fetchedAt=2026-11-25T13:18:37.024Z/2026-11-25T13:18:37.024Z",
+    "models.dev snapshot fetchedAt=2026-11-26T12:58:10.771Z",
+    "Arena text/webdev fetchedAt=2026-11-26T12:58:10.771Z/2026-11-26T12:58:10.771Z",
     "Arena text filtered to category=overall; webdev filtered to category=webdev; latest publish date, highest vote_count per model/org.",
     "No AA data embedded; AA links are external-only.",
-    "FX 6.6645 2026-11-24 from ECB reference rate via Frankfurter.",
+    "FX 6.6757 2026-11-25 from ECB reference rate via Frankfurter.",
     "Overrides: 0 entries, 0 applied.",
     "Output JSON Schema lives in data/schema and is validated before promotion."
   ]
