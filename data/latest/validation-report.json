@@ -41,7 +41,7 @@
       "available": 33,
       "mixed": 10
     },
-    "fxAgeDays": 2,
+    "fxAgeDays": 3,
     "arena": {
       "textRows": 11320,
       "webdevRows": 700,
@@ -63,6 +63,6 @@
       "hash": "c66340a9362f142d6b60fc5bf60607c7c5e61c5dfe5b82bcb0e3246b723fdd85"
     }
   },
-  "generatedAt": "2026-11-29T12:19:51.389Z",
-  "snapshotId": "20261129-19b679b8"
+  "generatedAt": "2026-11-30T14:09:03.499Z",
+  "snapshotId": "20261130-7799700e"
 }
