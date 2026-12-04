@@ -1,7 +1,7 @@
 # USD→CNY display-only conversion, fetched from the ECB reference rate via Frankfurter.
 # The pipeline refreshes this on --refresh; CNY is hidden when as_of is older than 14 days.
-usd_to_cny: 6.6605
-as_of: 2026-12-02
+usd_to_cny: 6.6587
+as_of: 2026-12-03
 source: ECB reference rate via Frankfurter
 source_url: https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY
-fetched_at: 2026-12-03T02:51:19.352Z
+fetched_at: 2026-12-04T04:40:24.786Z
