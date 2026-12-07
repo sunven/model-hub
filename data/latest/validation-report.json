@@ -28,9 +28,9 @@
       "webdev": 31
     },
     "offerStatusCounts": {
-      "available_unmarked": 1878,
+      "available_unmarked": 1877,
       "beta": 21,
-      "deprecated": 17
+      "deprecated": 18
     },
     "offerKindCounts": {
       "cloud": 136,
@@ -41,7 +41,7 @@
       "available": 33,
       "mixed": 10
     },
-    "fxAgeDays": 2,
+    "fxAgeDays": 3,
     "arena": {
       "textRows": 11320,
       "webdevRows": 714,
@@ -63,6 +63,6 @@
       "hash": "c66340a9362f142d6b60fc5bf60607c7c5e61c5dfe5b82bcb0e3246b723fdd85"
     }
   },
-  "generatedAt": "2026-12-06T12:20:05.380Z",
-  "snapshotId": "20261206-b2a088ed"
+  "generatedAt": "2026-12-07T13:57:37.537Z",
+  "snapshotId": "20261207-6267c7a2"
 }
