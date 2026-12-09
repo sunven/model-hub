@@ -14,18 +14,18 @@
     "sourceRef": "arena_hf:text:Qwen3.8-27B:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_alibaba__qwen3.8-27b_default_2026-12-04",
+    "id": "sc_webdev_mv_alibaba__qwen3.8-27b_default_2026-12-08",
     "modelVersionId": "mv_alibaba__qwen3.8-27b",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1590.1119837818942,
-    "ciLow": 1584.3356422433303,
-    "ciHigh": 1595.888325320458,
-    "rank": 46,
-    "votes": 23233,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Qwen3.8-27B:2026-12-04"
+    "rating": 1590.4088568146526,
+    "ciLow": 1584.6424184519262,
+    "ciHigh": 1596.175295177379,
+    "rank": 47,
+    "votes": 23301,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Qwen3.8-27B:2026-12-08"
   },
   {
     "id": "sc_text_mv_alibaba__qwen3.8-max_default_2026-11-22",
@@ -42,18 +42,18 @@
     "sourceRef": "arena_hf:text:Qwen3.8-Max:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_alibaba__qwen3.8-max_default_2026-12-04",
+    "id": "sc_webdev_mv_alibaba__qwen3.8-max_default_2026-12-08",
     "modelVersionId": "mv_alibaba__qwen3.8-max",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1670.5098732454398,
-    "ciLow": 1658.3678239057708,
-    "ciHigh": 1682.6519225851089,
+    "rating": 1670.568807830478,
+    "ciLow": 1658.4243122894777,
+    "ciHigh": 1682.713303371478,
     "rank": 21,
-    "votes": 3334,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Qwen3.8-Max:2026-12-04"
+    "votes": 3332,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Qwen3.8-Max:2026-12-08"
   },
   {
     "id": "sc_text_mv_amazon__nova-2-lite_default_2026-11-22",
@@ -84,18 +84,18 @@
     "sourceRef": "arena_hf:text:Claude Fable 5.1 (Max):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_anthropic__claude-fable-5-1_max_2026-12-04",
+    "id": "sc_webdev_mv_anthropic__claude-fable-5-1_max_2026-12-08",
     "modelVersionId": "mv_anthropic__claude-fable-5-1",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1742.0267423991072,
-    "ciLow": 1734.669799408232,
-    "ciHigh": 1749.383685389983,
+    "rating": 1741.3572904204975,
+    "ciLow": 1734.0746408017935,
+    "ciHigh": 1748.6399400392015,
     "rank": 11,
-    "votes": 11391,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Claude Fable 5.1 (Max):2026-12-04"
+    "votes": 11594,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Claude Fable 5.1 (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_anthropic__claude-haiku-5-5_high_2026-11-22",
@@ -112,18 +112,18 @@
     "sourceRef": "arena_hf:text:Claude Haiku 5.5 (High):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_anthropic__claude-haiku-5-5_high_2026-12-04",
+    "id": "sc_webdev_mv_anthropic__claude-haiku-5-5_high_2026-12-08",
     "modelVersionId": "mv_anthropic__claude-haiku-5-5",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "High",
-    "rating": 1593.4084520772744,
-    "ciLow": 1586.113046036226,
-    "ciHigh": 1600.7038581183228,
-    "rank": 45,
-    "votes": 10052,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Claude Haiku 5.5 (High):2026-12-04"
+    "rating": 1593.1935776940302,
+    "ciLow": 1585.995089723766,
+    "ciHigh": 1600.3920656642943,
+    "rank": 46,
+    "votes": 10429,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Claude Haiku 5.5 (High):2026-12-08"
   },
   {
     "id": "sc_text_mv_anthropic__claude-opus-5-5_high_2026-11-22",
@@ -140,18 +140,18 @@
     "sourceRef": "arena_hf:text:Claude Opus 5.5 (High):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_anthropic__claude-opus-5-5_max_2026-12-04",
+    "id": "sc_webdev_mv_anthropic__claude-opus-5-5_max_2026-12-08",
     "modelVersionId": "mv_anthropic__claude-opus-5-5",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1817.940342849074,
-    "ciLow": 1807.7846726052976,
-    "ciHigh": 1828.096013092851,
-    "rank": 1,
-    "votes": 5737,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Claude Opus 5.5 (Max):2026-12-04"
+    "rating": 1817.0202759900242,
+    "ciLow": 1807.032677826859,
+    "ciHigh": 1827.007874153189,
+    "rank": 2,
+    "votes": 5914,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Claude Opus 5.5 (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_anthropic__claude-sonnet-5-5_xhigh_2026-11-22",
@@ -168,32 +168,32 @@
     "sourceRef": "arena_hf:text:Claude Sonnet 5.5 (xHigh):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_anthropic__claude-sonnet-5-5_xhigh_2026-12-04",
+    "id": "sc_webdev_mv_anthropic__claude-sonnet-5-5_xhigh_2026-12-08",
     "modelVersionId": "mv_anthropic__claude-sonnet-5-5",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "xHigh",
-    "rating": 1772.234431227641,
-    "ciLow": 1763.5131986864812,
-    "ciHigh": 1780.9556637688006,
+    "rating": 1771.9868528244147,
+    "ciLow": 1763.3738768090743,
+    "ciHigh": 1780.599828839755,
     "rank": 3,
-    "votes": 7715,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Claude Sonnet 5.5 (xHigh):2026-12-04"
+    "votes": 7945,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Claude Sonnet 5.5 (xHigh):2026-12-08"
   },
   {
-    "id": "sc_webdev_mv_anthropic__claude-sonnet-5-5_high_2026-12-04",
+    "id": "sc_webdev_mv_anthropic__claude-sonnet-5-5_high_2026-12-08",
     "modelVersionId": "mv_anthropic__claude-sonnet-5-5",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "High",
-    "rating": 1713.2429332021857,
-    "ciLow": 1705.6196593079949,
-    "ciHigh": 1720.8662070963765,
+    "rating": 1713.7643686139554,
+    "ciLow": 1706.2196739015587,
+    "ciHigh": 1721.3090633263519,
     "rank": 13,
-    "votes": 9812,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Claude Sonnet 5.5 (High):2026-12-04"
+    "votes": 10043,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Claude Sonnet 5.5 (High):2026-12-08"
   },
   {
     "id": "sc_text_mv_deepseek__deepseek-v4-pro-0813_high-20260813_2026-11-22",
@@ -210,32 +210,32 @@
     "sourceRef": "arena_hf:text:DeepSeek-V4-Pro (High, 20260813):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_deepseek__deepseek-v4-pro-0813_high-20260813_2026-12-04",
+    "id": "sc_webdev_mv_deepseek__deepseek-v4-pro-0813_high-20260813_2026-12-08",
     "modelVersionId": "mv_deepseek__deepseek-v4-pro-0813",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "High, 20260813",
-    "rating": 1581.2357311301498,
-    "ciLow": 1571.6955183887858,
-    "ciHigh": 1590.7759438715138,
-    "rank": 52,
-    "votes": 4570,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:DeepSeek-V4-Pro (High, 20260813):2026-12-04"
+    "rating": 1581.5091146927762,
+    "ciLow": 1571.9715145229475,
+    "ciHigh": 1591.0467148626049,
+    "rank": 53,
+    "votes": 4572,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:DeepSeek-V4-Pro (High, 20260813):2026-12-08"
   },
   {
-    "id": "sc_webdev_mv_deepseek__deepseek-v4.1-flash-1017_max_2026-12-04",
+    "id": "sc_webdev_mv_deepseek__deepseek-v4.1-flash-1017_max_2026-12-08",
     "modelVersionId": "mv_deepseek__deepseek-v4.1-flash-1017",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1660.3741325617311,
-    "ciLow": 1654.4072015773559,
-    "ciHigh": 1666.3410635461064,
-    "rank": 23,
-    "votes": 21418,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:DeepSeek-V4.1-Flash-20261017 (Max):2026-12-04"
+    "rating": 1658.6669504711767,
+    "ciLow": 1652.7692431320083,
+    "ciHigh": 1664.5646578103454,
+    "rank": 24,
+    "votes": 22094,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:DeepSeek-V4.1-Flash-20261017 (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_google__gemini-3.1-pro-preview-customtools_default_2026-11-22",
@@ -252,18 +252,18 @@
     "sourceRef": "arena_hf:text:Gemini 3.1 Pro Preview:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_google__gemini-3.1-pro-preview-customtools_default_2026-12-04",
+    "id": "sc_webdev_mv_google__gemini-3.1-pro-preview-customtools_default_2026-12-08",
     "modelVersionId": "mv_google__gemini-3.1-pro-preview-customtools",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1446.6706385441619,
-    "ciLow": 1441.5552092529306,
-    "ciHigh": 1451.7860678353932,
-    "rank": 94,
-    "votes": 23680,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Gemini 3.1 Pro Preview:2026-12-04"
+    "rating": 1446.5813222933145,
+    "ciLow": 1441.470132224959,
+    "ciHigh": 1451.6925123616704,
+    "rank": 95,
+    "votes": 23721,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Gemini 3.1 Pro Preview:2026-12-08"
   },
   {
     "id": "sc_text_mv_google__gemini-3.5-flash-lite_default_2026-11-22",
@@ -280,18 +280,18 @@
     "sourceRef": "arena_hf:text:Gemini 3.5 Flash-Lite:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_google__gemini-3.5-flash-lite_default_2026-12-04",
+    "id": "sc_webdev_mv_google__gemini-3.5-flash-lite_default_2026-12-08",
     "modelVersionId": "mv_google__gemini-3.5-flash-lite",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1434.366943862521,
-    "ciLow": 1392.8852989590605,
-    "ciHigh": 1475.848588765982,
-    "rank": 104,
+    "rating": 1434.3975191990269,
+    "ciLow": 1392.9155774512396,
+    "ciHigh": 1475.8794609468139,
+    "rank": 105,
     "votes": 229,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Gemini 3.5 Flash-Lite:2026-12-04"
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Gemini 3.5 Flash-Lite:2026-12-08"
   },
   {
     "id": "sc_text_mv_google__gemini-3.8-flash_high_2026-11-22",
@@ -308,18 +308,18 @@
     "sourceRef": "arena_hf:text:Gemini 3.8 Flash (High):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_google__gemini-3.8-flash_high_2026-12-04",
+    "id": "sc_webdev_mv_google__gemini-3.8-flash_high_2026-12-08",
     "modelVersionId": "mv_google__gemini-3.8-flash",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "High",
-    "rating": 1584.1222880027071,
-    "ciLow": 1577.9267372025392,
-    "ciHigh": 1590.3178388028755,
-    "rank": 50,
-    "votes": 16189,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Gemini 3.8 Flash (High):2026-12-04"
+    "rating": 1584.307969837972,
+    "ciLow": 1578.1599437926852,
+    "ciHigh": 1590.4559958832585,
+    "rank": 49,
+    "votes": 16467,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Gemini 3.8 Flash (High):2026-12-08"
   },
   {
     "id": "sc_text_mv_meta__muse-glimmer-30b_default_2026-11-22",
@@ -336,18 +336,18 @@
     "sourceRef": "arena_hf:text:Muse Glimmer:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_meta__muse-glimmer-30b_default_2026-12-04",
+    "id": "sc_webdev_mv_meta__muse-glimmer-30b_default_2026-12-08",
     "modelVersionId": "mv_meta__muse-glimmer-30b",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1352.6016642451214,
-    "ciLow": 1336.8186649519917,
-    "ciHigh": 1368.3846635382513,
-    "rank": 134,
+    "rating": 1352.3929137787777,
+    "ciLow": 1336.601034700022,
+    "ciHigh": 1368.1847928575337,
+    "rank": 135,
     "votes": 1609,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Muse Glimmer:2026-12-04"
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Muse Glimmer:2026-12-08"
   },
   {
     "id": "sc_text_mv_meta__muse-spark-1.1_default_2026-11-22",
@@ -364,18 +364,18 @@
     "sourceRef": "arena_hf:text:Muse Spark 1.1:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_meta__muse-spark-1.1_default_2026-12-04",
+    "id": "sc_webdev_mv_meta__muse-spark-1.1_default_2026-12-08",
     "modelVersionId": "mv_meta__muse-spark-1.1",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1541.607712613616,
-    "ciLow": 1533.9091409288017,
-    "ciHigh": 1549.3062842984305,
-    "rank": 63,
-    "votes": 7750,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Muse Spark 1.1:2026-12-04"
+    "rating": 1541.530239700902,
+    "ciLow": 1533.837010194458,
+    "ciHigh": 1549.2234692073462,
+    "rank": 64,
+    "votes": 7755,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Muse Spark 1.1:2026-12-08"
   },
   {
     "id": "sc_text_mv_meta__muse-wonder-1.0_max_2026-11-22",
@@ -392,18 +392,18 @@
     "sourceRef": "arena_hf:text:Muse Wonder (Max):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_meta__muse-wonder-1.0_max_2026-12-04",
+    "id": "sc_webdev_mv_meta__muse-wonder-1.0_max_2026-12-08",
     "modelVersionId": "mv_meta__muse-wonder-1.0",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1644.4932796105154,
-    "ciLow": 1636.4662491553072,
-    "ciHigh": 1652.5203100657236,
+    "rating": 1644.4020783599399,
+    "ciLow": 1636.4926679669738,
+    "ciHigh": 1652.311488752906,
     "rank": 28,
-    "votes": 7659,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Muse Wonder (Max):2026-12-04"
+    "votes": 7917,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Muse Wonder (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_mistral__mistral-large-4_default_2026-11-22",
@@ -420,18 +420,18 @@
     "sourceRef": "arena_hf:text:Mistral Large 4:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_mistral__mistral-large-4_default_2026-12-04",
+    "id": "sc_webdev_mv_mistral__mistral-large-4_default_2026-12-08",
     "modelVersionId": "mv_mistral__mistral-large-4",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1569.9118636147077,
-    "ciLow": 1559.00902269479,
-    "ciHigh": 1580.8147045346254,
-    "rank": 55,
-    "votes": 3727,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Mistral Large 4:2026-12-04"
+    "rating": 1569.4527482150067,
+    "ciLow": 1558.793978361201,
+    "ciHigh": 1580.1115180688128,
+    "rank": 56,
+    "votes": 3938,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Mistral Large 4:2026-12-08"
   },
   {
     "id": "sc_text_mv_mistral__mistral-medium-latest_default_2026-11-22",
@@ -462,32 +462,32 @@
     "sourceRef": "arena_hf:text:Kimi K3 (Max):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_moonshotai__kimi-k3_max_2026-12-04",
+    "id": "sc_webdev_mv_moonshotai__kimi-k3_max_2026-12-08",
     "modelVersionId": "mv_moonshotai__kimi-k3",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1659.6744945134697,
-    "ciLow": 1654.1590688993138,
-    "ciHigh": 1665.1899201276256,
-    "rank": 24,
-    "votes": 24131,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Kimi K3 (Max):2026-12-04"
+    "rating": 1659.7668169795693,
+    "ciLow": 1654.2746339891103,
+    "ciHigh": 1665.2589999700283,
+    "rank": 23,
+    "votes": 24345,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Kimi K3 (Max):2026-12-08"
   },
   {
-    "id": "sc_webdev_mv_moonshotai__kimi-k3.1-pro_max_2026-12-04",
+    "id": "sc_webdev_mv_moonshotai__kimi-k3.1-pro_max_2026-12-08",
     "modelVersionId": "mv_moonshotai__kimi-k3.1-pro",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1680.724888532527,
-    "ciLow": 1672.258916137389,
-    "ciHigh": 1689.1908609276652,
+    "rating": 1680.1190578257824,
+    "ciLow": 1671.7891951073884,
+    "ciHigh": 1688.4489205441764,
     "rank": 19,
-    "votes": 6921,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Kimi K3.1 Pro (Max):2026-12-04"
+    "votes": 7164,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Kimi K3.1 Pro (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_nvidia__nemotron-3.5-super-vl-120b-a12b_nvfp4_2026-11-22",
@@ -504,18 +504,18 @@
     "sourceRef": "arena_hf:text:NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_nvidia__nemotron-3.5-super-vl-120b-a12b_nvfp4_2026-12-04",
+    "id": "sc_webdev_mv_nvidia__nemotron-3.5-super-vl-120b-a12b_nvfp4_2026-12-08",
     "modelVersionId": "mv_nvidia__nemotron-3.5-super-vl-120b-a12b",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "NVFP4",
-    "rating": 1402.2412752201844,
-    "ciLow": 1392.767725578538,
-    "ciHigh": 1411.7148248618312,
-    "rank": 112,
-    "votes": 7269,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4):2026-12-04"
+    "rating": 1403.312150050526,
+    "ciLow": 1393.948099037803,
+    "ciHigh": 1412.676201063249,
+    "rank": 113,
+    "votes": 7509,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4):2026-12-08"
   },
   {
     "id": "sc_text_mv_openai__gpt-6-astra_max_2026-11-22",
@@ -532,18 +532,18 @@
     "sourceRef": "arena_hf:text:GPT-6 Astra (Max):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_openai__gpt-6-astra_max_2026-12-04",
+    "id": "sc_webdev_mv_openai__gpt-6-astra_max_2026-12-08",
     "modelVersionId": "mv_openai__gpt-6-astra",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1763.2349642269974,
-    "ciLow": 1755.4355048063599,
-    "ciHigh": 1771.0344236476349,
+    "rating": 1764.4106645036923,
+    "ciLow": 1756.6955609564966,
+    "ciHigh": 1772.125768050888,
     "rank": 5,
-    "votes": 10294,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:GPT-6 Astra (Max):2026-12-04"
+    "votes": 10559,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:GPT-6 Astra (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_openai__gpt-6-luna_max_2026-11-22",
@@ -560,18 +560,18 @@
     "sourceRef": "arena_hf:text:GPT-6 Luna (Max):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_openai__gpt-6-luna_max_2026-12-04",
+    "id": "sc_webdev_mv_openai__gpt-6-luna_max_2026-12-08",
     "modelVersionId": "mv_openai__gpt-6-luna",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1577.6189449470212,
-    "ciLow": 1571.9209852656836,
-    "ciHigh": 1583.3169046283588,
-    "rank": 53,
-    "votes": 33725,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:GPT-6 Luna (Max):2026-12-04"
+    "rating": 1578.048181807753,
+    "ciLow": 1572.3732771187938,
+    "ciHigh": 1583.723086496712,
+    "rank": 54,
+    "votes": 34170,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:GPT-6 Luna (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_openai__gpt-6-sol_max_2026-11-22",
@@ -588,18 +588,18 @@
     "sourceRef": "arena_hf:text:GPT-6 Sol (Max):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_openai__gpt-6-sol_max_2026-12-04",
+    "id": "sc_webdev_mv_openai__gpt-6-sol_max_2026-12-08",
     "modelVersionId": "mv_openai__gpt-6-sol",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1673.9778136828336,
-    "ciLow": 1666.458726877213,
-    "ciHigh": 1681.4969004884547,
+    "rating": 1673.5759706238905,
+    "ciLow": 1666.1356148345717,
+    "ciHigh": 1681.0163264132095,
     "rank": 20,
-    "votes": 9279,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:GPT-6 Sol (Max):2026-12-04"
+    "votes": 9508,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:GPT-6 Sol (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_openai__gpt-6.1-sol_max_2026-11-22",
@@ -616,18 +616,18 @@
     "sourceRef": "arena_hf:text:GPT-6.1 Sol (Max):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_openai__gpt-6.1-sol_max_2026-12-04",
+    "id": "sc_webdev_mv_openai__gpt-6.1-sol_max_2026-12-08",
     "modelVersionId": "mv_openai__gpt-6.1-sol",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1747.0169066231879,
-    "ciLow": 1738.334535603689,
-    "ciHigh": 1755.6992776426873,
-    "rank": 10,
-    "votes": 7341,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:GPT-6.1 Sol (Max):2026-12-04"
+    "rating": 1747.1652585580662,
+    "ciLow": 1738.5721332949713,
+    "ciHigh": 1755.758383821161,
+    "rank": 9,
+    "votes": 7556,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:GPT-6.1 Sol (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_stepfun__step-3.5-flash-2603_default_2026-11-22",
@@ -644,18 +644,18 @@
     "sourceRef": "arena_hf:text:Step-3.5-Flash:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_tencent__hy4-preview_default_2026-12-04",
+    "id": "sc_webdev_mv_tencent__hy4-preview_default_2026-12-08",
     "modelVersionId": "mv_tencent__hy4-preview",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1631.280337433021,
-    "ciLow": 1621.4447110620617,
-    "ciHigh": 1641.1159638039803,
-    "rank": 32,
-    "votes": 4523,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Hy4 preview:2026-12-04"
+    "rating": 1631.6205169754437,
+    "ciLow": 1621.7895694356705,
+    "ciHigh": 1641.4514645152167,
+    "rank": 33,
+    "votes": 4527,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Hy4 preview:2026-12-08"
   },
   {
     "id": "sc_text_mv_upstage__solar-pro4_default_2026-11-22",
@@ -672,18 +672,18 @@
     "sourceRef": "arena_hf:text:Solar Pro 4:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_upstage__solar-pro4_default_2026-12-04",
+    "id": "sc_webdev_mv_upstage__solar-pro4_default_2026-12-08",
     "modelVersionId": "mv_upstage__solar-pro4",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1369.098914244456,
-    "ciLow": 1358.5679943405448,
-    "ciHigh": 1379.629834148367,
-    "rank": 127,
-    "votes": 4440,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Solar Pro 4:2026-12-04"
+    "rating": 1369.1170224145935,
+    "ciLow": 1358.5943692868696,
+    "ciHigh": 1379.6396755423175,
+    "rank": 128,
+    "votes": 4443,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Solar Pro 4:2026-12-08"
   },
   {
     "id": "sc_text_mv_xai__grok-4.5_default_2026-11-22",
@@ -700,18 +700,18 @@
     "sourceRef": "arena_hf:text:Grok 4.5:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_xai__grok-4.5_default_2026-12-04",
+    "id": "sc_webdev_mv_xai__grok-4.5_default_2026-12-08",
     "modelVersionId": "mv_xai__grok-4.5",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1552.27173205916,
-    "ciLow": 1545.5377881664526,
-    "ciHigh": 1559.0056759518675,
-    "rank": 61,
-    "votes": 10667,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Grok 4.5:2026-12-04"
+    "rating": 1552.2343722472406,
+    "ciLow": 1545.5051821492111,
+    "ciHigh": 1558.96356234527,
+    "rank": 62,
+    "votes": 10678,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Grok 4.5:2026-12-08"
   },
   {
     "id": "sc_text_mv_xai__grok-4.7_xhigh_2026-11-22",
@@ -728,18 +728,18 @@
     "sourceRef": "arena_hf:text:Grok 4.7 (xHigh):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_xai__grok-4.7_xhigh_2026-12-04",
+    "id": "sc_webdev_mv_xai__grok-4.7_xhigh_2026-12-08",
     "modelVersionId": "mv_xai__grok-4.7",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "xHigh",
-    "rating": 1640.6648844412812,
-    "ciLow": 1633.4143555887117,
-    "ciHigh": 1647.9154132938502,
-    "rank": 29,
-    "votes": 10240,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:Grok 4.7 (xHigh):2026-12-04"
+    "rating": 1639.7356736573865,
+    "ciLow": 1632.565649226647,
+    "ciHigh": 1646.905698088126,
+    "rank": 30,
+    "votes": 10494,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:Grok 4.7 (xHigh):2026-12-08"
   },
   {
     "id": "sc_text_mv_xiaomi__mimo-v2.6-flash_default_2026-11-22",
@@ -756,18 +756,18 @@
     "sourceRef": "arena_hf:text:MiMo-V2.6-Flash:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_xiaomi__mimo-v2.6-flash_default_2026-12-04",
+    "id": "sc_webdev_mv_xiaomi__mimo-v2.6-flash_default_2026-12-08",
     "modelVersionId": "mv_xiaomi__mimo-v2.6-flash",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1637.7349957172219,
-    "ciLow": 1630.626315480683,
-    "ciHigh": 1644.8436759537603,
-    "rank": 31,
-    "votes": 10979,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:MiMo-V2.6-Flash:2026-12-04"
+    "rating": 1636.1892746052572,
+    "ciLow": 1629.1310738665256,
+    "ciHigh": 1643.2474753439888,
+    "rank": 32,
+    "votes": 11173,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:MiMo-V2.6-Flash:2026-12-08"
   },
   {
     "id": "sc_text_mv_xiaomi__mimo-v2.6-pro_default_2026-11-22",
@@ -784,18 +784,18 @@
     "sourceRef": "arena_hf:text:MiMo-V2.6-Pro:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_xiaomi__mimo-v2.6-pro_default_2026-12-04",
+    "id": "sc_webdev_mv_xiaomi__mimo-v2.6-pro_default_2026-12-08",
     "modelVersionId": "mv_xiaomi__mimo-v2.6-pro",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1624.3816149027216,
-    "ciLow": 1617.3914546189476,
-    "ciHigh": 1631.3717751864956,
-    "rank": 35,
-    "votes": 11403,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:MiMo-V2.6-Pro:2026-12-04"
+    "rating": 1625.361758282244,
+    "ciLow": 1618.4402791723182,
+    "ciHigh": 1632.28323739217,
+    "rank": 34,
+    "votes": 11670,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:MiMo-V2.6-Pro:2026-12-08"
   },
   {
     "id": "sc_text_mv_zhipuai__glm-5.3_max_2026-11-22",
@@ -812,18 +812,18 @@
     "sourceRef": "arena_hf:text:GLM-5.3 (Max):2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_zhipuai__glm-5.3_max_2026-12-04",
+    "id": "sc_webdev_mv_zhipuai__glm-5.3_max_2026-12-08",
     "modelVersionId": "mv_zhipuai__glm-5.3",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "Max",
-    "rating": 1622.5127481389704,
-    "ciLow": 1616.0875380229813,
-    "ciHigh": 1628.93795825496,
-    "rank": 36,
-    "votes": 14735,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:GLM-5.3 (Max):2026-12-04"
+    "rating": 1621.888232349877,
+    "ciLow": 1615.525600272627,
+    "ciHigh": 1628.2508644271272,
+    "rank": 37,
+    "votes": 15025,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:GLM-5.3 (Max):2026-12-08"
   },
   {
     "id": "sc_text_mv_zhipuai__glm-5.3-flash_default_2026-11-22",
@@ -840,17 +840,17 @@
     "sourceRef": "arena_hf:text:GLM-5.3-Flash:2026-11-22"
   },
   {
-    "id": "sc_webdev_mv_zhipuai__glm-5.3-flash_default_2026-12-04",
+    "id": "sc_webdev_mv_zhipuai__glm-5.3-flash_default_2026-12-08",
     "modelVersionId": "mv_zhipuai__glm-5.3-flash",
     "source": "arena_hf",
     "board": "webdev",
     "condition": "default",
-    "rating": 1612.5372415542288,
-    "ciLow": 1606.619095047095,
-    "ciHigh": 1618.4553880613626,
-    "rank": 42,
-    "votes": 25761,
-    "snapshotDate": "2026-12-04",
-    "sourceRef": "arena_hf:webdev:GLM-5.3-Flash:2026-12-04"
+    "rating": 1612.405635219774,
+    "ciLow": 1606.5274438006008,
+    "ciHigh": 1618.2838266389472,
+    "rank": 43,
+    "votes": 26041,
+    "snapshotDate": "2026-12-08",
+    "sourceRef": "arena_hf:webdev:GLM-5.3-Flash:2026-12-08"
   }
 ]
