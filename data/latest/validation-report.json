@@ -13,12 +13,13 @@
     "model has no Arena score: mv_bytedance-seed__seed-character",
     "model has no Arena score: mv_bytedance-seed__seed-evolving",
     "open_weights mismatch for mistral/mistral-large-4: launch=false, source=true",
-    "open_weights mismatch for moonshotai/kimi-k3.1-pro: launch=false, source=true"
+    "open_weights mismatch for moonshotai/kimi-k3.1-pro: launch=false, source=true",
+    "open_weights mismatch for stepfun/step-3.5-flash-2603: launch=true, source=false"
   ],
   "stats": {
     "launchModels": 43,
     "models": 43,
-    "offers": 1953,
+    "offers": 1963,
     "scores": 61,
     "unmatched": 529,
     "modelsWithScores": 33,
@@ -28,18 +29,18 @@
       "webdev": 31
     },
     "offerStatusCounts": {
-      "available_unmarked": 1915,
-      "beta": 21,
-      "deprecated": 17
+      "available_unmarked": 1921,
+      "beta": 20,
+      "deprecated": 22
     },
     "offerKindCounts": {
-      "cloud": 137,
+      "cloud": 144,
       "first_party": 56,
-      "gateway": 1760
+      "gateway": 1763
     },
     "availabilityCounts": {
-      "available": 34,
-      "mixed": 9
+      "available": 33,
+      "mixed": 10
     },
     "fxAgeDays": 0,
     "arena": {
@@ -63,6 +64,6 @@
       "hash": "c66340a9362f142d6b60fc5bf60607c7c5e61c5dfe5b82bcb0e3246b723fdd85"
     }
   },
-  "generatedAt": "2026-12-09T17:09:15.974Z",
-  "snapshotId": "20261209-a77d479d"
+  "generatedAt": "2026-12-10T18:42:18.788Z",
+  "snapshotId": "20261210-f185f4a0"
 }
