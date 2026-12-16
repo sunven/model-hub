@@ -21,7 +21,7 @@
     "models": 43,
     "offers": 1989,
     "scores": 61,
-    "unmatched": 532,
+    "unmatched": 536,
     "modelsWithScores": 33,
     "modelsWithoutScores": 10,
     "byBoard": {
@@ -39,19 +39,19 @@
       "gateway": 1791
     },
     "availabilityCounts": {
-      "available": 34,
-      "mixed": 9
+      "available": 35,
+      "mixed": 8
     },
-    "fxAgeDays": 0,
+    "fxAgeDays": 1,
     "arena": {
-      "textRows": 11320,
-      "webdevRows": 729,
-      "textCategoryRows": 427,
-      "webdevCategoryRows": 169,
-      "textDeduped": 427,
-      "webdevDeduped": 168,
+      "textRows": 11389,
+      "webdevRows": 738,
+      "textCategoryRows": 430,
+      "webdevCategoryRows": 171,
+      "textDeduped": 429,
+      "webdevDeduped": 170,
       "scores": 61,
-      "unmatched": 532,
+      "unmatched": 536,
       "matchedRows": 61,
       "byBoard": {
         "text": 30,
@@ -64,6 +64,6 @@
       "hash": "c66340a9362f142d6b60fc5bf60607c7c5e61c5dfe5b82bcb0e3246b723fdd85"
     }
   },
-  "generatedAt": "2026-12-15T23:35:45.883Z",
-  "snapshotId": "20261215-ef1d0541"
+  "generatedAt": "2026-12-16T14:42:14.496Z",
+  "snapshotId": "20261216-cfb65b89"
 }
