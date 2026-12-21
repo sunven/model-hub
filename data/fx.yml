@@ -4,4 +4,4 @@ usd_to_cny: 6.7038
 as_of: 2026-12-18
 source: ECB reference rate via Frankfurter
 source_url: https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY
-fetched_at: 2026-12-20T09:38:34.353Z
+fetched_at: 2026-12-21T10:59:36.293Z
