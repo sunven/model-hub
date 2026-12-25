@@ -21,7 +21,7 @@
     "models": 43,
     "offers": 2085,
     "scores": 61,
-    "unmatched": 546,
+    "unmatched": 548,
     "modelsWithScores": 33,
     "modelsWithoutScores": 10,
     "byBoard": {
@@ -29,9 +29,9 @@
       "webdev": 31
     },
     "offerStatusCounts": {
-      "available_unmarked": 2021,
+      "available_unmarked": 2019,
       "beta": 33,
-      "deprecated": 31
+      "deprecated": 33
     },
     "offerKindCounts": {
       "cloud": 146,
@@ -44,14 +44,14 @@
     },
     "fxAgeDays": 1,
     "arena": {
-      "textRows": 11492,
+      "textRows": 11532,
       "webdevRows": 766,
-      "textCategoryRows": 434,
+      "textCategoryRows": 436,
       "webdevCategoryRows": 177,
-      "textDeduped": 433,
+      "textDeduped": 435,
       "webdevDeduped": 176,
       "scores": 61,
-      "unmatched": 546,
+      "unmatched": 548,
       "matchedRows": 61,
       "byBoard": {
         "text": 30,
@@ -64,6 +64,6 @@
       "hash": "c66340a9362f142d6b60fc5bf60607c7c5e61c5dfe5b82bcb0e3246b723fdd85"
     }
   },
-  "generatedAt": "2026-12-24T10:46:46.222Z",
-  "snapshotId": "20261224-b8c4457e"
+  "generatedAt": "2026-12-25T10:55:35.412Z",
+  "snapshotId": "20261225-a1537d7e"
 }
